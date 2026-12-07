@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Supporto — Prima Chiedi</title>
+<meta name="description" content="Supporto di Prima Chiedi, un'app di bottega01.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.bottega01.com/prima-chiedi-legal/support.html">
+<link rel="icon" href="/icons/favicon.svg" type="image/svg+xml">
+<style>
+  /* --------------------------------------------------------------
+     VARIABILI DELL'APP — generate da themes.json con build.py.
+     Non modificare qui: cambia themes.json e rigenera.
+     -------------------------------------------------------------- */
+  :root{
+    --accent:#1E6C72;
+    --ink:#171715;
+    --paper:#F2EEE4;
+    --muted:#716B62;
+    --line:rgba(23,23,21,.18);
+    --tint:rgba(23,23,21,.045);
+    --link-line:rgba(30,108,114,.35);
+    color-scheme:light dark;
+  }
+  /* Tema scuro: le stesse variabili, con i colori scuri dell'app. */
+  @media (prefers-color-scheme: dark){
+    :root{
+      --accent:#66B8C2;
+      --ink:#E9F1F3;
+      --paper:#121B20;
+      --muted:#A2B1B8;
+      --line:rgba(233,241,243,.2);
+      --tint:rgba(233,241,243,.06);
+      --link-line:rgba(102,184,194,.45);
+    }
+  }
+
+  /* Caratteri serviti dal sito: stesso dominio, un file per tutte le app. */
+  @font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:400;font-display:swap;
+    src:url("/fonts/ibm-plex-sans-latin-400-normal.woff2") format("woff2")}
+  @font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:500;font-display:swap;
+    src:url("/fonts/ibm-plex-sans-latin-500-normal.woff2") format("woff2")}
+  @font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:600;font-display:swap;
+    src:url("/fonts/ibm-plex-sans-latin-600-normal.woff2") format("woff2")}
+  @font-face{font-family:"IBM Plex Mono";font-style:normal;font-weight:400;font-display:swap;
+    src:url("/fonts/ibm-plex-mono-latin-400-normal.woff2") format("woff2")}
+
+  *{box-sizing:border-box;margin:0;padding:0}
+  /* Testo che segue le dimensioni scelte in iOS (anche nel browser dell'app):
+     la radice prende il corpo di sistema, tutto il resto è in rem. */
+  html{font-size:17px;-webkit-text-size-adjust:100%}
+  @supports (font:-apple-system-body){html{font:-apple-system-body}}
+  body{background:var(--paper);color:var(--ink);
+    font-family:"IBM Plex Sans","Helvetica Neue",Arial,sans-serif;
+    font-size:1rem;line-height:1.65;-webkit-font-smoothing:antialiased;
+    overflow-wrap:break-word}
+  .wrap{max-width:720px;margin:0 auto;padding:clamp(28px,5vw,72px) clamp(20px,5vw,32px) 96px}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+  .top{display:flex;align-items:center;justify-content:space-between;gap:16px;
+    padding-bottom:22px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+  .brand{font-weight:600;font-size:.88rem;letter-spacing:-.01em;color:var(--ink);text-decoration:none}
+  .brand sup{color:var(--accent);font-size:.62em;font-weight:500;vertical-align:super}
+  .doc{font-family:"IBM Plex Mono",monospace;font-size:.65rem;letter-spacing:.13em;
+    text-transform:uppercase;color:var(--muted)}
+
+  h1{font-size:max(1.3rem,clamp(30px,5.5vw,46px));hyphens:auto;line-height:1.08;letter-spacing:-.03em;
+    font-weight:600;margin:clamp(38px,6vw,64px) 0 10px}
+  .app{font-family:"IBM Plex Mono",monospace;font-size:.7rem;letter-spacing:.13em;
+    text-transform:uppercase;color:var(--accent)}
+  .updated{color:var(--muted);font-size:.82rem;margin-top:14px;
+    padding-bottom:clamp(28px,4vw,44px);border-bottom:1px solid var(--line)}
+
+  h2{font-size:1.18rem;hyphens:auto;font-weight:600;letter-spacing:-.015em;
+    margin:clamp(34px,4.5vw,52px) 0 12px;scroll-margin-top:24px}
+  h3{font-size:1.06rem;font-weight:600;margin:26px 0 8px}
+  p{margin:0 0 14px;max-width:66ch}
+  ul,ol{margin:0 0 16px;padding-left:22px;max-width:66ch}
+  li{margin-bottom:7px}
+  a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--link-line)}
+  a:hover{border-bottom-color:var(--accent)}
+  strong{font-weight:600}
+
+  .box{background:var(--tint);border-left:2px solid var(--accent);
+    padding:18px 20px;margin:24px 0}
+  .box p:last-child{margin-bottom:0}
+
+  table{width:100%;border-collapse:collapse;margin:18px 0;font-size:.88rem}
+  th,td{text-align:left;padding:11px 12px 11px 0;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-weight:600;font-size:.76rem;letter-spacing:.02em}
+
+  .foot{margin-top:clamp(48px,7vw,80px);padding-top:24px;border-top:1px solid var(--line);
+    display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+    font-size:.76rem;color:var(--muted)}
+  .foot a{color:var(--muted);border-bottom-color:var(--line)}
+  .foot nav{display:flex;gap:18px;flex-wrap:wrap}
+
+  @media print{body{background:#fff} .top,.foot nav{display:none}}
+
+  /* Segnaposto ancora da compilare: evidenziati, e una pagina che li contiene
+     non è pubblicabile (build.py lo segnala). */
+  .ph{background:#FFF1B8;color:#171715;padding:0 3px;border-radius:2px;font-weight:600}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <a class="brand" href="https://www.bottega01.com/">bottega<sup>01</sup></a>
+    <span class="doc">Supporto</span>
+  </header>
+
+  <p class="app" style="margin-top:clamp(38px,6vw,64px)">Prima Chiedi</p>
+  <h1>Supporto</h1>
+  <p class="updated">Ultimo aggiornamento: <strong>7 dicembre 2026</strong></p>
+
+  <div class="box">
+    <p><strong>Scrivi a <a href="mailto:support@bottega01.com">support@bottega01.com</a>.</strong>
+    Risponde una persona. Dicci il modello di iPhone, la versione di iOS e la versione dell'app: si fa prima.</p>
+  </div>
+
+  <h2>Domande frequenti</h2>
+
+  <h3>Ho già cliccato, dato un codice o pagato: che cosa faccio?</h3>
+  <p>In modalità semplice tocca <strong>«È già successo: cosa faccio ora?»</strong>. In modalità completa: <strong>«Controlla» → «Aiuto urgente» → «È già successo»</strong>. Chiama subito la tua banca dal numero sul retro della carta di credito o del bancomat, o dall'app ufficiale. In un'emergenza chiama il 112.</p>
+
+  <h3>Il verdetto mi sembra sbagliato</h3>
+  <p>L'app dà indicazioni, non certezze. Scrivici il testo del messaggio (senza codici, password o dati della carta di credito o del bancomat) e il verdetto che hai visto: lo usiamo per risponderti e per correggere l'app.</p>
+
+  <h3>Come disdico l'abbonamento?</h3>
+  <p>Nell'app: <strong>«Impostazioni» → «Gestisci o disdici»</strong>. In modalità semplice: <strong>l'ingranaggio in alto → «Abbonamento»</strong>. Oppure sull'iPhone: <strong>Impostazioni → il tuo nome → Abbonamenti → Prima Chiedi</strong>. Disdici almeno 24 ore prima del rinnovo. Resta attivo fino alla fine del periodo già pagato.</p>
+
+  <h3>Come tolgo il consenso all'analisi online?</h3>
+  <p>In modalità completa: <strong>«Impostazioni»</strong>, poi spegni <strong>«Analisi online»</strong>. In modalità semplice: <strong>l'ingranaggio in alto → «Privacy e dati»</strong>, poi spegni <strong>«Analisi online»</strong>. Da quel momento i controlli restano sul telefono.</p>
+
+  <h3>Come cancello i miei dati?</h3>
+  <p>In modalità completa apri <strong>«Impostazioni» → «Privacy e dati»</strong>: lì cancelli la banca e il comune, la cronologia dei controlli, i contatti fidati e la parola segreta. In modalità semplice, da <strong>l'ingranaggio in alto → «Privacy e dati»</strong>, cancelli la banca; per il resto passa prima alla modalità completa. Cancella la parola segreta prima di togliere l'app: può restare nel portachiavi del telefono. Per i dati inviati con l'analisi online leggi l'<a href="privacy-policy.html">informativa privacy</a> o scrivi a <a href="mailto:privacy@bottega01.com">privacy@bottega01.com</a>.</p>
+
+  <h3>Ho cambiato iPhone: come recupero l'abbonamento?</h3>
+  <p>In <strong>«Impostazioni»</strong> tocca <strong>«Ripristina acquisti»</strong>, con lo stesso account Apple. In modalità semplice: <strong>l'ingranaggio in alto → «Abbonamento» → «Ripristina acquisti»</strong>. Non paghi di nuovo.</p>
+
+  <h2 id="segnala">Segnalare una risposta</h2>
+  <p>Se una risposta scritta dall'intelligenza artificiale, o il testo di un avviso, ti sembra sbagliato, offensivo o pericoloso, scrivici all'indirizzo qui sotto e incolla il testo: l'app l'ha già copiato. Leggiamo ogni segnalazione e ti rispondiamo.</p>
+  <p><a href="mailto:support@bottega01.com">support@bottega01.com</a></p>
+
+  <h2>Segnala un problema</h2>
+  <p>Scrivi a <a href="mailto:support@bottega01.com">support@bottega01.com</a> con il modello di iPhone, la versione di iOS e che cosa stavi facendo. Non mandarci mai codici, password o dati della carta di credito o del bancomat.</p>
+  <footer class="foot">
+    <span>© 2026 bottega01</span>
+    <nav>
+      <a href="privacy-policy.html">Privacy</a>
+      <a href="terms-of-service.html">Termini</a>
+      <a href="support.html">Supporto</a>
+      <a href="https://www.bottega01.com/">bottega01.com</a>
+    </nav>
+  </footer>
+
+</div>
+</body>
+</html>
