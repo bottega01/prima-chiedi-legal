@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Termini d'uso — Prima Chiedi</title>
+<meta name="description" content="Termini d'uso di Prima Chiedi, un'app di bottega01.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.bottega01.com/prima-chiedi-legal/terms-of-service.html">
+<link rel="icon" href="/icons/favicon.svg" type="image/svg+xml">
+<style>
+  /* --------------------------------------------------------------
+     VARIABILI DELL'APP — generate da themes.json con build.py.
+     Non modificare qui: cambia themes.json e rigenera.
+     -------------------------------------------------------------- */
+  :root{
+    --accent:#1E6C72;
+    --ink:#171715;
+    --paper:#F2EEE4;
+    --muted:#716B62;
+    --line:rgba(23,23,21,.18);
+    --tint:rgba(23,23,21,.045);
+    --link-line:rgba(30,108,114,.35);
+    color-scheme:light dark;
+  }
+  /* Tema scuro: le stesse variabili, con i colori scuri dell'app. */
+  @media (prefers-color-scheme: dark){
+    :root{
+      --accent:#66B8C2;
+      --ink:#E9F1F3;
+      --paper:#121B20;
+      --muted:#A2B1B8;
+      --line:rgba(233,241,243,.2);
+      --tint:rgba(233,241,243,.06);
+      --link-line:rgba(102,184,194,.45);
+    }
+  }
+
+  /* Caratteri serviti dal sito: stesso dominio, un file per tutte le app. */
+  @font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:400;font-display:swap;
+    src:url("/fonts/ibm-plex-sans-latin-400-normal.woff2") format("woff2")}
+  @font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:500;font-display:swap;
+    src:url("/fonts/ibm-plex-sans-latin-500-normal.woff2") format("woff2")}
+  @font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:600;font-display:swap;
+    src:url("/fonts/ibm-plex-sans-latin-600-normal.woff2") format("woff2")}
+  @font-face{font-family:"IBM Plex Mono";font-style:normal;font-weight:400;font-display:swap;
+    src:url("/fonts/ibm-plex-mono-latin-400-normal.woff2") format("woff2")}
+
+  *{box-sizing:border-box;margin:0;padding:0}
+  /* Testo che segue le dimensioni scelte in iOS (anche nel browser dell'app):
+     la radice prende il corpo di sistema, tutto il resto è in rem. */
+  html{font-size:17px;-webkit-text-size-adjust:100%}
+  @supports (font:-apple-system-body){html{font:-apple-system-body}}
+  body{background:var(--paper);color:var(--ink);
+    font-family:"IBM Plex Sans","Helvetica Neue",Arial,sans-serif;
+    font-size:1rem;line-height:1.65;-webkit-font-smoothing:antialiased;
+    overflow-wrap:break-word}
+  .wrap{max-width:720px;margin:0 auto;padding:clamp(28px,5vw,72px) clamp(20px,5vw,32px) 96px}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+  .top{display:flex;align-items:center;justify-content:space-between;gap:16px;
+    padding-bottom:22px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+  .brand{font-weight:600;font-size:.88rem;letter-spacing:-.01em;color:var(--ink);text-decoration:none}
+  .brand sup{color:var(--accent);font-size:.62em;font-weight:500;vertical-align:super}
+  .doc{font-family:"IBM Plex Mono",monospace;font-size:.65rem;letter-spacing:.13em;
+    text-transform:uppercase;color:var(--muted)}
+
+  h1{font-size:max(1.3rem,clamp(30px,5.5vw,46px));hyphens:auto;line-height:1.08;letter-spacing:-.03em;
+    font-weight:600;margin:clamp(38px,6vw,64px) 0 10px}
+  .app{font-family:"IBM Plex Mono",monospace;font-size:.7rem;letter-spacing:.13em;
+    text-transform:uppercase;color:var(--accent)}
+  .updated{color:var(--muted);font-size:.82rem;margin-top:14px;
+    padding-bottom:clamp(28px,4vw,44px);border-bottom:1px solid var(--line)}
+
+  h2{font-size:1.18rem;hyphens:auto;font-weight:600;letter-spacing:-.015em;
+    margin:clamp(34px,4.5vw,52px) 0 12px;scroll-margin-top:24px}
+  h3{font-size:1.06rem;font-weight:600;margin:26px 0 8px}
+  p{margin:0 0 14px;max-width:66ch}
+  ul,ol{margin:0 0 16px;padding-left:22px;max-width:66ch}
+  li{margin-bottom:7px}
+  a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--link-line)}
+  a:hover{border-bottom-color:var(--accent)}
+  strong{font-weight:600}
+
+  .box{background:var(--tint);border-left:2px solid var(--accent);
+    padding:18px 20px;margin:24px 0}
+  .box p:last-child{margin-bottom:0}
+
+  table{width:100%;border-collapse:collapse;margin:18px 0;font-size:.88rem}
+  th,td{text-align:left;padding:11px 12px 11px 0;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-weight:600;font-size:.76rem;letter-spacing:.02em}
+
+  .foot{margin-top:clamp(48px,7vw,80px);padding-top:24px;border-top:1px solid var(--line);
+    display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+    font-size:.76rem;color:var(--muted)}
+  .foot a{color:var(--muted);border-bottom-color:var(--line)}
+  .foot nav{display:flex;gap:18px;flex-wrap:wrap}
+
+  @media print{body{background:#fff} .top,.foot nav{display:none}}
+
+  /* Segnaposto ancora da compilare: evidenziati, e una pagina che li contiene
+     non è pubblicabile (build.py lo segnala). */
+  .ph{background:#FFF1B8;color:#171715;padding:0 3px;border-radius:2px;font-weight:600}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <a class="brand" href="https://www.bottega01.com/">bottega<sup>01</sup></a>
+    <span class="doc">Termini d'uso</span>
+  </header>
+
+  <p class="app" style="margin-top:clamp(38px,6vw,64px)">Prima Chiedi</p>
+  <h1>Termini d'uso</h1>
+  <p class="updated">Ultimo aggiornamento: <strong>7 dicembre 2026</strong></p>
+
+  <h2>1. Che cosa fa e che cosa non fa Prima Chiedi</h2>
+  <div class="box">
+    <p>Prima Chiedi ti aiuta a capire se un messaggio, una chiamata, un link o un numero hanno i segni di una truffa, e ti dice che cosa fare. Dà indicazioni: non è una certezza. Non sostituisce la tua banca, le forze dell'ordine o il parere di una persona di cui ti fidi. «Nessun segnale di truffa» vuol dire che non abbiamo trovato segnali di truffa: non è una garanzia. In un'emergenza chiama il 112. Per la tua banca usa solo il numero sul retro della carta di credito o del bancomat, o l'app ufficiale.</p>
+  </div>
+
+  <h2>2. Il servizio</h2>
+  <p>L'app controlla sul telefono messaggi, foto dello schermo, link e numeri, e propone che cosa fare. Se accendi l'analisi online, una parte dei contenuti è analizzata da un servizio di intelligenza artificiale (Anthropic, Claude API), come spiega l'<a href="privacy-policy.html">informativa privacy</a>. L'intelligenza artificiale può sbagliare: per questo l'app tiene sempre il verdetto più prudente fra il suo e quello del telefono. Gli avvisi sulle truffe vengono da fonti pubbliche, come il CERT-AGID: li riassume il nostro servizio con l'intelligenza artificiale di Anthropic, che può sbagliare.</p>
+  <p>Questi Termini valgono per l'app Prima Chiedi per iPhone, un'app di bottega01. La offre Francesco Sarpellon. Scaricando o usando l'app li accetti.</p>
+
+  <h2>3. Chi può usarla</h2>
+  <p>L'app è pensata per adulti. Non è rivolta ai minori di 18 anni.</p>
+
+  <h2>4. Abbonamento</h2>
+  <p>Alcune funzioni sono comprese nell'abbonamento mensile «Famiglia Protetta». L'abbonamento si paga con il tuo account Apple e <strong>si rinnova da solo</strong> ogni mese, se non lo disdici almeno 24 ore prima della fine del periodo. Se al momento dell'acquisto ti viene proposta una prova gratuita, alla fine della prova l'abbonamento parte da solo, salvo disdetta.</p>
+  <p>Per gestire o disdire l'abbonamento: nell'app, <strong>«Impostazioni» → «Gestisci o disdici»</strong>; in modalità semplice, <strong>l'ingranaggio in alto → «Abbonamento»</strong>; oppure sull'iPhone, <strong>Impostazioni → il tuo nome → Abbonamenti</strong>. Dopo la disdetta l'abbonamento resta attivo fino alla fine del periodo già pagato.</p>
+  <p>I pagamenti e i rimborsi li gestisce Apple, secondo le sue regole: noi non vediamo e non conserviamo i dati di pagamento.</p>
+  <p>Restano gratis per tutti, per sempre: l'aiuto urgente («Mi stanno chiedendo soldi adesso» e «È già successo»), «Chiedi a un familiare» con un contatto, la parola segreta, le analisi sul telefono, il controllo dei numeri e le prime 5 analisi online, in tutto. Con Famiglia Protetta: fino a 35 analisi online al mese, contando insieme analisi e domande all'assistente (nella prova gratuita fino a 3 al giorno), gli avvisi sulle truffe con la notifica del mattino, Impara, le stampe, fino a 5 contatti fidati e il riepilogo per la famiglia. L'analisi online parte solo se dai il consenso, anche con l'abbonamento.</p>
+
+  <h2>5. Uso consentito</h2>
+  <p>Puoi usare l'app solo per scopi leciti. Non puoi decompilarla o modificarla, disturbare il nostro servizio, interrogarlo in modo automatico o eccessivo, o cercare di usare le funzioni a pagamento senza pagarle.</p>
+
+  <h2>6. Proprietà dei contenuti</h2>
+  <p>Testi, grafica e codice dell'app sono di bottega01 o concessi in licenza. Gli avvisi tratti da fonti pubbliche citano la fonte. I contenuti che inserisci restano tuoi.</p>
+
+  <h2>7. Nessuna promessa sui risultati</h2>
+  <p>Facciamo il possibile perché l'app funzioni, ma può sbagliare o fermarsi. Non possiamo promettere che ogni verdetto sia giusto o che il servizio sia sempre disponibile. Le decisioni restano tue: nel dubbio, fermati e chiedi a qualcuno di cui ti fidi.</p>
+
+  <h2>8. Responsabilità</h2>
+  <p>Nei limiti consentiti dalla legge, non rispondiamo dei danni indiretti derivati dall'uso dell'app o da un verdetto. Restano salvi i diritti che la legge italiana ed europea riconosce ai consumatori.</p>
+
+  <h2>9. Servizi di altri</h2>
+  <p>L'app usa Anthropic (Claude API) per l'analisi online, il registro pubblico dei call center dell'AGCOM per i numeri e Apple per gli acquisti. Per quei servizi valgono anche le loro condizioni.</p>
+
+  <h2>10. Disponibilità</h2>
+  <p>I controlli sul telefono funzionano anche senza rete. L'analisi online e le notizie sulle truffe richiedono la connessione e dipendono da servizi esterni: possono essere momentaneamente non disponibili. Puoi smettere di usare l'app quando vuoi, togliendola dal telefono.</p>
+
+  <h2>11. Legge applicabile</h2>
+  <p>Questi Termini sono regolati dalla legge italiana. Se sei un consumatore, restano i diritti che ti dà la legge europea, e per una causa vale il giudice del luogo dove vivi.</p>
+
+  <h2>12. Modifiche</h2>
+  <p>Se questi Termini cambiano, la data in alto si aggiorna.</p>
+
+  <h2>13. Contatti</h2>
+  <p>Francesco Sarpellon (bottega01) — <a href="mailto:hello@bottega01.com">hello@bottega01.com</a></p>
+  <footer class="foot">
+    <span>© 2026 bottega01</span>
+    <nav>
+      <a href="privacy-policy.html">Privacy</a>
+      <a href="terms-of-service.html">Termini</a>
+      <a href="support.html">Supporto</a>
+      <a href="https://www.bottega01.com/">bottega01.com</a>
+    </nav>
+  </footer>
+
+</div>
+</body>
+</html>
